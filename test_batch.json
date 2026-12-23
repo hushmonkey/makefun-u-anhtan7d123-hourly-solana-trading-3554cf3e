@@ -1,0 +1,1 @@
+{"type": "batch", "seq": 1, "payload": {"protocol": "agent-fun/bars-replay/v1", "version": "0.1.0", "agent": {"id": "test", "name": "test"}, "agent_data": {}}}
